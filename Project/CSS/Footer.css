@@ -1,0 +1,33 @@
+footer{
+    margin: 0;
+    background-image: url(/zaiskri-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    height: 300px;
+    width: 100%;
+    bottom: 0px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    font-size: 3rem;
+}
+
+.footer-content{ 
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 500;
+    text-shadow: 2px 2px 1px black;
+    text-align: center;
+    padding: 30px;
+}
+.footer-naslov{
+    color: white;
+}
+
+.footer-dolje{
+ color: red;
+}

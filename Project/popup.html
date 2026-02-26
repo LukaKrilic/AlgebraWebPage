@@ -1,0 +1,33 @@
+<div class="popup-overlay" id="popupOverlay">
+  <div class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <h2 id="popupTitle">Kontaktirajte nas</h2>
+    <form id="contactForm">
+
+      <label for="name">Puno ime</label>
+      <input type="text" id="fullname" name="fullname" required />
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="importance">Važnost poruke</label>
+      <select id="importance" name="importance" required>
+        <option value="" disabled selected>Odaberi važnost</option>
+        <option value="low">Niska</option>
+        <option value="high">Visoka</option>
+      </select>
+
+      <label for="message">Poruka</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <div class="checkbox-container">
+        <input type="checkbox" id="notifications" name="notifications" />
+        <label for="notifications">Želim primati obavijesti</label>
+      </div>
+
+    <div class="form-buttons">
+        <button type="submit" class="send-btn">Pošalji</button>
+        <button type="button" class="cancel-btn" id="cancelBtn">Odustani</button>
+    </div>
+    </form>
+  </div>
+</div>

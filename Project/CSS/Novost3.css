@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.Novost3Naslov{
+    background-image: url(/novost3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    margin-top: 100px;
+
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+h1{
+    color: white;
+    font-size: 3rem;
+    text-shadow: 2px 2px 2px black;
+    text-align: center;
+}
+h3{
+    justify-content: center;
+    text-align: center;
+    border-bottom: 2px solid orange;
+    padding: 1%;
+    font-weight: 700;
+}
+
+p{
+    padding: 5%;
+    font-size: 1.5rem;
+}

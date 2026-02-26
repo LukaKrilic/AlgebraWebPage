@@ -1,0 +1,45 @@
+header ul{
+    list-style-type: none;
+    position: fixed;
+    width: 100%;
+    background-color: black;
+    overflow: hidden;
+    padding: 20px;
+    top: 0px;
+    left: 0px;
+    margin: 0px;
+    z-index: 2;
+}
+header li{
+    float: left;
+}
+
+header a{
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+    color: white;
+    text-align: left;
+    font-weight: bold;
+    font-size: large;
+}
+header a:hover{
+    color: yellow;
+}
+
+.Opcije{
+    position: absolute;
+    right: 2%;
+}
+
+header .Opcije a{
+    color: rgb(255, 174, 0);
+}
+header .Opcije a:hover{
+    color: yellow;
+}
+
+a i{
+    color: rgb(194, 112, 4);
+}
+

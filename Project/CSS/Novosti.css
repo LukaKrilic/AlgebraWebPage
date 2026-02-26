@@ -1,0 +1,63 @@
+main{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    padding-top: 10%;
+}
+
+h1{
+border-bottom: solid orange 2px;
+text-align: center;
+font-size: 5rem;
+
+}
+.novost{
+    border-radius: 50%;
+    border: solid rgb(241, 241, 241) 20px;
+    box-shadow: black;
+
+    height: 400px;
+    width: 400px;
+    max-width: 100%;
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+
+    color:white;
+    text-shadow: 2px 2px 1px black;
+    font-size: 1.2rem;
+    text-align: center;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.novost a {
+    text-decoration: none;
+    color: white;
+}
+
+#datum{
+    color: yellow;
+}
+
+.novost1cijeli{
+    background-image: url(/novost1.jpg);
+}
+
+.novost2cijeli{
+    background-image: url(/novost2.jpg);
+}
+
+.novost3cijeli{
+    background-image: url(/novost3.jpg);
+}
+
+footer{
+    position: fixed;
+}

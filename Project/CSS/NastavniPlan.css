@@ -1,0 +1,28 @@
+main{
+    margin: 10%;
+}
+#naslov{
+    border-bottom: solid orange 2px;
+    text-align: center;
+}
+#predmeti{
+    max-width: 100%
+}
+
+#predmeti-kontejner{
+    display: flex;
+    margin: 30px;
+    justify-content: space-around;
+}
+#manji-kontejner{
+    min-width: 200px;
+}
+
+.table{
+    max-width: 1000px;
+}
+
+footer{
+    position: fixed;
+
+}

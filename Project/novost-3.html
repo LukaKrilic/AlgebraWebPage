@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Luka Krilic">
+    <meta name="description" content="Algebrina web stranica">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPIT</title>
+    <link rel="icon" href="Materijali za projekt/img/Algebra-logo.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/CSS/Novost3.css">
+    <link rel="stylesheet" href="/CSS/Header.css">
+    <link rel="stylesheet" href="/CSS/Footer.css">
+    <link rel="stylesheet" href="/CSS/Contact.css">
+</head>
+<body>
+<div>
+    <header>
+        <ul>
+            <li><a href="Prijava.html" id="prijava-btn" onclick="odjava()">Odjavi se <i class="bi bi-box-arrow-in-right icon1"></i></a> </li>
+            <li><a href="Pocetna.html"><i class="bi bi-house-fill icon"></i> Početna</a> </li>
+            <li><a href="ONama.html"><i class="bi bi-chat-dots-fill icon"></i> O nama</a> </li>
+            <li><a href="Novosti.html"><i class="bi bi-newspaper icon"></i> Novosti</a> </li>
+            <li><a href="NastavniPlan.html" id="nastavni-plan"><i class="bi bi-book-fill icon"></i> Nastavni plan</a></li>
+            <li><a href="#" id="contactBtn"><i class="bi bi-envelope-fill icon"></i> Kontakt</a></li>
+            </ul>
+    </header>
+    <div id="popupContainer"></div>
+</div>
+    <div class="Novost3Naslov"></div>
+    
+    <h3>Digitalno Junior ljeto</h3>
+
+    
+    <p>
+        Algebra Junior organizira edukativne i zabavne ljetne
+        praznike za sve osnovnoškolce! I ove smo godine
+        pripremili digitalne radionice za djecu čiji je fokus
+        rješavanja raznih problema korištenjem tehnologije,
+        multimedije, digitalnog dizajna i komunikacija te
+        stvaranju sadržaja u svim multimedijskim i softverskim
+        oblicima. Radionice se održavaju u sklopu Digitalnog
+        ljetnog kampa u Crikvenici i Digitalne ljetne škole u
+        Zagrebu kako bismo se družili, zabavljali i učili i na
+        moru i na kontinentu! Na digitalnom kampu i u školi
+        provodit će se dva različita programa koji su
+        namijenjena djeci od 1. do 8. razreda. Ovisno o
+        odabranom terminu, polaznici će prolaziti kroz 1. ili 2.
+        program, a u slučaju pohađanja dvotjednih programa -
+        oba. U prvom programu nađe nindže uče biti glazbeni
+        menadžeri dok su u drugom novinari i kreatori
+        informacija masovnih medija. Provjerite termine, cijene
+        i lokacije škole i kampa na sljedećem linku.
+    </p>
+
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-naslov">
+                <h2> BUDI IZVRSTAN U ONOM STO VOLIS</h2>
+            </div>
+            <br>
+            <div class="footer-dolje">
+                <h2> ZAISKRI</h2>
+            </div>
+        </div>
+        </footer>
+
+        <div class="modal" id="#reg-modal" tabindex="-1" aria-labelledby="modal-title" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fs-5" id="modal-title" style="font-size: 30px !important;">
+                            <i class="bi bi-envelope-fill icon" style="color: #0D6EFD;"></i> Kontaktirajte nas
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="login" action="https://www.fulek.com/mvc/supit/project-contact-form">
+                            <fieldset>
+    
+                                <label for="PunoIme">Puno ime</label> <br>
+                                <input type="text" name="PunoIme" id="PunoIme" /> <br>
+    
+                                <label for="Email">E-mail</label> <br>
+                                <input type="email" name="Email" id="Email" /> <br>
+    
+                                <label for="Vaznost">Važnost poruke</label> <br>
+                                <select name="Vaznost" id="Vaznost">
+                                    <option value="Niska">Niska</option>
+                                    <option value="Visoka">Visoka</option>
+                                </select> <br>
+    
+                                <label for="Poruka">Poruka</label> <br>
+                                <textarea name="Poruka" id="Poruka" cols="30" rows="10"></textarea> <br>
+    
+                                <label for="Obavijesti">Želim primati obavijesti</label>
+                                <input type="checkbox" name="Obavijesti" id="Obavijesti"
+                                    style="width: 20px; height: 20px;" value="true">
+                                <br>
+                                </fieldset>
+    
+                                <div class="modal-footer">
+                                <button type="submit" class="btn btn-primary" >Pošalji</button>
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                    style="background-color: red;">Odustani</button>    
+                                </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+        <script src="/JS/odjava.js"></script>
+        <script src="/JS/popup.js"></script>
+</body>
+</html>

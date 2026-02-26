@@ -1,0 +1,200 @@
+/*
+. DIV
+# ID
+*/
+*{
+    margin: 0;
+    padding: 0;
+    scroll-padding-top: 80px;
+}
+
+#algebra-iz-zraka{
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+}
+
+#o-nama-id
+{
+    text-align: center;
+    padding: 1rem;
+    font-weight: bolder;
+    font-family: "consolas", sans-serif;
+    border-bottom: solid orange 2px;
+
+}
+
+#nase-Vrijednosti-id{
+    text-align: center;
+    color: red;
+    padding: 2.5rem;
+    font-size: 2rem;
+    font-family: 'Arial Narrow Bold', sans-serif;
+}
+
+.vrijednosti-content{
+    text-align: center;
+    background-color: whitesmoke;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 8%;
+    font-family: "Lucida Handwriting", cursive;
+    font-size: large;
+    width: auto;
+}
+#vrijednosti-table-id{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#vrijednosti-table{
+    border: 1px solid rgb(100, 100, 100);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#vrijednosti-table-naslov{
+    font-size: 1.2rem;
+    padding-left: 0.5rem;
+    
+}
+
+#vrijednosti-table-content{
+    padding: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: small;
+    width: 40ch;
+}
+
+#povijest-id{
+    text-align: center;
+    color: red;
+    padding: 2.5rem;
+    font-size: 2rem;
+    font-family: 'Arial Narrow Bold', sans-serif;
+}
+.povijest-content{
+    text-align: center;
+    background-color: whitesmoke;
+    padding-left: 20%;
+    padding: 10%;
+    font-family: "Lucida Handwriting", cursive;
+    font-size: large;
+    width: auto;
+}
+
+#povijest-table-id{
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+
+#povijest-table{
+    border: 1px solid rgb(100, 100, 100);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#povijest-table-naslov{
+    font-size: 1.2rem;
+    padding-left: 0.5rem;
+    text-transform: uppercase;
+    
+}
+
+#povijest-table-content{
+    padding: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: small;
+    width: 40ch;
+}
+
+
+
+#algebra-grupa-id{
+    text-align: center;
+    color: red;
+    padding: 2.5rem;
+    font-size: 2rem;
+    font-family: 'Arial Narrow Bold', sans-serif;
+}
+
+.algebra-grupa-content{
+    text-align: center;
+    background-color: whitesmoke;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 8%;
+    font-family: "Lucida Handwriting", cursive;
+    font-size: large;
+    width: auto;
+}
+
+#algebra-grupa-table-id{
+    text-align: center;
+    margin: auto;
+    padding: 8%;
+}
+
+#algebra-grupa-table-naslov{
+    font-family: 'Segoe UI';
+    font-weight: 600;
+    line-height: 30px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid gray;
+    padding-bottom: 20px;
+}
+
+#algebra-grupa-slika{
+    height: 130px;
+    margin-top: 10px;
+    
+}
+
+#kako-do-nas-id{
+    text-align: center;
+    color: red;
+    padding: 2.5rem;
+    font-size: 2rem;
+    font-family: 'Arial Narrow Bold', sans-serif;
+}
+
+.kako-do-nas-table{
+    font-size: 1rem;
+    padding: 5px;
+    border: gray solid 2px;
+    margin-left: 10%;
+    margin-right: 10%;
+    background-color: white;
+    width: 80%;
+}
+
+#nas-table-content{
+    padding: 2%;
+
+}
+
+h4{
+    padding: 1%;
+    font-size: 25px;
+    font-weight: 100;
+}
+
+#lokacija-container{
+    background-image: url(../kakoDoNas.jpg);
+    justify-content: center;
+    padding: 10px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#mapa{
+    margin: 0;
+    height: 400px;
+}
+
+.mapa iframe{
+    padding-left: 25%;
+    
+}

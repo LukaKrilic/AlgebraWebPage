@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Luka Krilic">
+        <meta name="description" content="Algebrina web stranica">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SUPIT</title>
+        <link rel="icon" href="Materijali za projekt/img/Algebra-logo.png" type="image/x-icon">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    
+        <link rel="stylesheet" href="/CSS/Prijava.css">
+        <link rel="stylesheet" href="/CSS/Header.css">
+        <link rel="stylesheet" href="/CSS/Footer.css">
+        <link rel="stylesheet" href="/CSS/Contact.css">
+    </head>
+<body>
+    <header>
+        <ul>
+            <li><a href="Prijava.html"></i>Prijavi se <i class="bi bi-box-arrow-in-right icon1"> </a></li>
+            <li><a href="Pocetna.html"><i class="bi bi-house-fill icon"></i> Početna</a> </li>
+            <li><a href="ONama.html"><i class="bi bi-chat-dots-fill icon"></i> O nama</a> </li>
+            <li><a href="Novosti.html"><i class="bi bi-newspaper icon"></i> Novosti</a> </li>
+            <li><a href="#" id="contactBtn"><i class="bi bi-envelope-fill icon"></i> Kontakt</a></li>
+        </ul>
+    </header>
+
+<div id="popupContainer"></div>
+
+<div class="forma">
+
+    <form id="prijava">
+
+        <fieldset id="prijavaFieldset">
+
+            <h1>PRIJAVA KORISNIKA</h1>
+    
+        
+                <label for="korisnickoIme">Korisničko ime</label>
+                <br>
+                <input type="text" name="korisnickoIme" id="korisnickoIme" autofocus>
+                <br>
+        
+                <label for="lozinka">Lozinka </label>
+                <br>
+                <input type="password" name="lozinka" id="lozinka">
+                <br>
+
+                <button>Prijavi se</button>
+                <p class="poruka"></p>
+                <p>Nemaš račun? <a href="Registracija.html"> Registriraj se</a></p>
+
+        </fieldset>
+    </form>
+</div>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-naslov">
+                <h2> BUDI IZVRSTAN U ONOM STO VOLIS</h2>
+            </div>
+            <br>
+            <div class="footer-dolje">
+                <h2> ZAISKRI</h2>
+            </div>
+        </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+        <script src="/JS/odjava.js"></script>
+        <script src="/JS/prijava.js"></script>
+        <script src="/JS/popup.js"></script>
+
+</body>
+</html>

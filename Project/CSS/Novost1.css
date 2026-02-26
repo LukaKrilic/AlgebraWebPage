@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.Novost1Naslov{
+    background-image: url(/novost1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+h1{
+    color: white;
+    font-size: 3rem;
+    text-shadow: 2px 2px 2px black;
+    text-align: center;
+}
+h3{
+    justify-content: center;
+    text-align: center;
+    border-bottom: 2px solid orange;
+    padding: 1%;
+    font-weight: 700;
+}
+
+p{
+    padding: 5%;
+    font-size: 1.5rem;
+}
+
+.kontejner {
+    margin: 0 auto;
+    width: min-content;
+}
+
+video {
+    width: 1000px;
+    margin: 25px;
+    border-radius: 15px;
+}
+
+.galerija img {
+    width: 47%;
+    border: 3px solid black;
+    border-radius: 15px;
+    margin: 10px;
+    
+}
+
+.galerija img:hover{
+    border-color: blue;
+}
